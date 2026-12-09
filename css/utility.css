@@ -1,9 +1,1 @@
-/* Desktop */
-.desktop-nav a.active {
-  color: blue;
-}
 
-/* Mobile */
-.mobile-nav a.active img {
-  opacity: 0.5;
-}

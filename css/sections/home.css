@@ -1,0 +1,181 @@
+/* =========================
+   HOME SECTION
+   ========================= */
+
+#home {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0 1.5rem;
+}
+
+.hero-container {
+  display: flex;
+  flex-direction: column;
+  width: fit-content;
+  max-width: 100%;
+}
+
+#home h1 {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  font-size: clamp(2.5rem, 16vw, 4rem);
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  text-align: center;
+  overflow-wrap: anywhere;
+  position: relative;
+}
+
+.role-text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  width: 100%;
+  white-space: nowrap;
+
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  font-size: clamp(1rem, 5vw, 1.5rem);
+  font-weight: 500;
+}
+
+.role-text::before,
+.role-text::after {
+  content: "";
+  flex: 1 1 0;
+  min-width: 0;
+  height: 3px;
+  background-color: var(--color-border);
+}
+
+/* TECHNOLOGY TAGS */
+
+.tag-list {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 2rem;
+  margin-bottom: 4rem;
+}
+
+.tag {
+  border: 2px solid var(--color-border);
+  border-radius: 16px;
+  padding: 0.5rem 1rem;
+  text-transform: uppercase;
+  font-family: var(--font-display);
+}
+
+/* TYPEWRITER */
+
+.typewriter-text {
+  text-transform: uppercase;
+  font-family: var(--font-code);
+}
+
+.typewriter-text::before {
+  content: "> ";
+}
+
+.typewriter-text::after {
+  content: "";
+  display: inline-block;
+  width: 5px;
+  height: 1em;
+  vertical-align: -0.15em;
+  background-color: var(--color-accent);
+  margin-left: 3px;
+  animation: blink 1s steps(1) infinite;
+}
+
+@keyframes blink {
+  0%,
+  49% {
+    opacity: 1;
+  }
+
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+.scroll-indicator {
+  position: relative;
+  width: 36px;
+  height: 36px;
+  margin-top: 5rem;
+  transition: opacity 0.3s ease;
+  display: block;
+  background: url("../../assets/icons/scroll-indicator_icon.svg") center /
+    contain no-repeat;
+}
+
+.scroll-indicator::after {
+  content: "";
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 50%;
+
+  width: 10px;
+  height: 10px;
+
+  border-right: 2px solid var(--color-text-primary);
+  border-bottom: 2px solid var(--color-text-primary);
+
+  animation: point-down 1.5s ease-in-out infinite;
+}
+
+@keyframes point-down {
+  0%,
+  100% {
+    transform: translate(-50%, 0) rotate(45deg);
+  }
+
+  50% {
+    transform: translate(-50%, 6px) rotate(45deg);
+  }
+}
+
+.scroll-indicator.is-hidden {
+  opacity: 0;
+}
+
+/* =========================
+   RESPONSIVE - DESKTOP
+   ========================= */
+
+@media (min-width: 1024px) {
+  #home h1 {
+    font-size: clamp(5rem, 16vw, 7rem);
+  }
+
+  .role-text {
+    font-size: clamp(2rem, 5vw, 2.5rem);
+  }
+
+  .tag-list {
+    gap: 1rem;
+    margin-top: 3rem;
+    margin-bottom: 5rem;
+  }
+
+  .tag {
+    padding: 0.75rem 2rem;
+    font-size: 1.125rem;
+  }
+
+  .typewriter-text {
+    font-size: 1.25rem;
+  }
+
+  .scroll-indicator {
+    width: 48px;
+    height: 48px;
+  }
+}
