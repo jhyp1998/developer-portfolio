@@ -1,0 +1,85 @@
+/* =========================
+   PAGE LAYOUT
+   ========================= */
+
+body {
+  overflow: hidden;
+}
+
+main {
+  height: calc(100dvh - var(--mobile-nav-height));
+  overflow-y: auto;
+  scroll-behavior: smooth;
+
+  background-color: var(--color-bg);
+  background-image: url("../assets/images/portfolio-wireframe-wave.svg");
+  background-repeat: no-repeat;
+  background-position: center bottom;
+  background-size: 100% auto;
+}
+
+section {
+  min-height: 100dvh;
+}
+
+/* =========================
+   HEADER
+   ========================= */
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 1rem;
+}
+
+.header-bar {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.header-text-01 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.header-text-01::before {
+  content: "";
+  display: block;
+  width: 7px;
+  height: 7px;
+  background-color: var(--color-accent);
+  flex-shrink: 0;
+}
+
+.header-text-02 {
+  display: none;
+}
+
+.header-line {
+  flex: 1;
+  border-top: 1px solid var(--color-border);
+}
+
+/* =========================
+   RESPONSIVE - DESKTOP
+   ========================= */
+
+@media (min-width: 1024px) {
+  main {
+    margin-left: 220px;
+    height: 100dvh;
+  }
+
+  header {
+    left: 220px;
+    padding: 2rem;
+  }
+
+  .header-text-02 {
+    display: block;
+  }
+}

@@ -3,45 +3,148 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <meta
+      name="description"
+      content="Explore Mate Moho's developer portfolio, featuring full-stack development projects, technical skills, and experience with JavaScript, React, Python, C#, and SQL."
+    />
+    <title>Mate Moho | Full-Stack Developer</title>
     <link rel="stylesheet" href="./css/global.css" />
     <link rel="stylesheet" href="./css/utility.css" />
-    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/layout.css" />
+    <link rel="stylesheet" href="./css/navigation.css" />
+    <link rel="stylesheet" href="./css/sections/home.css" />
+    <link rel="stylesheet" href="./css/sections/about.css" />
     <script src="./js/main.js" defer></script>
   </head>
   <body>
     <header>
+      <div class="header-bar">
+        <p class="header-text-01">PORTFOLIO v1.0</p>
+        <span class="header-line" aria-hidden="true"></span>
+        <p class="header-text-02">FULLSTACK / DEVELOPER</p>
+      </div>
+
       <nav aria-label="Main navigation">
         <div class="mobile-nav">
           <ul class="nav-list">
             <li>
-              <a href="#home" aria-label="Home"
-                ><img src="./assets/icons/home_icon.svg" alt=""
-              /></a>
+              <a href="#home" aria-label="Home">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="m3 9 9-7 9 7v11a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"
+                  />
+                </svg>
+              </a>
             </li>
             <li>
-              <a href="#about" aria-label="About"
-                ><img src="./assets/icons/about_icon.svg" alt=""
-              /></a>
+              <a href="#about" aria-label="About">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                  <circle cx="12" cy="7" r="4" />
+                </svg>
+              </a>
             </li>
             <li>
-              <a href="#skills" aria-label="Skills"
-                ><img src="./assets/icons/skills_icon.svg" alt=""
-              /></a>
+              <a href="#skills" aria-label="Skills">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="m16 18 6-6-6-6" />
+                  <path d="m8 6-6 6 6 6" />
+                  <path d="m14.5 4-5 16" />
+                </svg>
+              </a>
             </li>
             <li>
-              <a href="#projects" aria-label="Projects"
-                ><img src="./assets/icons/projects_icon.svg" alt=""
-              /></a>
+              <a href="#projects" aria-label="Projects">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M20 20H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h4l2 3h10a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2Z"
+                  />
+                </svg>
+              </a>
             </li>
             <li>
-              <a href="#contact" aria-label="Contact"
-                ><img src="./assets/icons/contact_icon.svg" alt=""
-              /></a>
+              <a href="#contact" aria-label="Contact">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+              </a>
             </li>
           </ul>
         </div>
+
         <div class="desktop-nav">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="m16 18 6-6-6-6" />
+            <path d="m8 6-6 6 6 6" />
+            <path d="m14.5 4-5 16" />
+          </svg>
           <ul class="nav-list">
             <li><a href="#home">01 Home</a></li>
             <li><a href="#about">02 About</a></li>
@@ -52,14 +155,106 @@
         </div>
       </nav>
     </header>
+
     <main>
-      <section id="home">01 Home</section>
-      <section id="about">02 About</section>
-      <section id="skills">03 Skills</section>
-      <section id="projects">04 Projects</section>
+      <section id="home">
+        <div class="hero-container">
+          <h1>Mate Moho</h1>
+          <p class="role-text">Fullstack Developer</p>
+        </div>
+        <ul class="tag-list">
+          <li class="tag">JavaScript</li>
+          <li class="tag">React</li>
+          <li class="tag">Python</li>
+          <li class="tag">C#</li>
+          <li class="tag">SQL</li>
+        </ul>
+        <p class="typewriter-text">Building Digital Experiences</p>
+        <span class="scroll-indicator" aria-hidden="true"></span>
+      </section>
+
+      <section id="about">
+        <div class="about-content">
+          <div class="about-intro">
+            <div class="about-copy">
+              <p class="page-index">02 / ABOUT</p>
+              <h2 class="page-title">ABOUT ME_</h2>
+              <p class="page-text">
+                A career-switching developer with a strong foundation in
+                full-stack development, problem solving and a passion for
+                building practical, user-focused applications.
+              </p>
+            </div>
+
+            <div class="about-image-frame">
+              <img
+                class="about-image"
+                src="./assets/images/about_image.jpg"
+                alt="A dark developer workspace with computer monitors"
+              />
+            </div>
+          </div>
+
+          <div class="about-card-container">
+            <div class="card">
+              <img
+                class="card-icon"
+                src="./assets/icons/developement_icon.svg"
+                alt=""
+              />
+              <div class="sub-container">
+                <h3 class="sub-title">DEVELOPMENT</h3>
+                <p class="sub-text">Building real solutions</p>
+              </div>
+            </div>
+
+            <div class="card">
+              <img
+                class="card-icon"
+                src="./assets/icons/problem-solving_icon.svg"
+                alt=""
+              />
+              <div class="sub-container">
+                <h3 class="sub-title">PROBLEM SOLVING</h3>
+                <p class="sub-text">Turning ideas into working apps</p>
+              </div>
+            </div>
+
+            <div class="card">
+              <img
+                class="card-icon"
+                src="./assets/icons/continuous-learning_icon.svg"
+                alt=""
+              />
+              <div class="sub-container">
+                <h3 class="sub-title">CONTINUOUS LEARNING</h3>
+                <p class="sub-text">Expanding my skills &amp; toolkit</p>
+              </div>
+            </div>
+
+            <div class="card">
+              <img
+                class="card-icon"
+                src="./assets/icons/goal-oriented_icon.svg"
+                alt=""
+              />
+              <div class="sub-container">
+                <h3 class="sub-title">GOAL ORIENTED</h3>
+                <p class="sub-text">
+                  Delivering practical and reliable results
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <span class="scroll-indicator" aria-hidden="true"></span>
+      </section>
+
+      <section id="skills"></section>
+      <section id="projects"></section>
       <section id="contact">
-        05 Contact
-        <footer>05 Contact - footer</footer>
+        <footer></footer>
       </section>
     </main>
   </body>
