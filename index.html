@@ -14,6 +14,9 @@
     <link rel="stylesheet" href="./css/navigation.css" />
     <link rel="stylesheet" href="./css/sections/home.css" />
     <link rel="stylesheet" href="./css/sections/about.css" />
+    <link rel="stylesheet" href="./css/sections/skills.css" />
+    <link rel="stylesheet" href="./css/sections/projects.css" />
+    <link rel="stylesheet" href="./css/sections/contact.css" />
     <script src="./js/main.js" defer></script>
   </head>
   <body>
@@ -186,10 +189,14 @@
               </p>
             </div>
 
-            <div class="about-image-frame">
+            <div class="image-frame">
               <img
                 class="about-image"
-                src="./assets/images/about_image.jpg"
+                src="./assets/images/about_image.webp"
+                width="1920"
+                height="823"
+                loading="lazy"
+                decoding="async"
                 alt="A dark developer workspace with computer monitors"
               />
             </div>
@@ -251,10 +258,405 @@
         <span class="scroll-indicator" aria-hidden="true"></span>
       </section>
 
-      <section id="skills"></section>
-      <section id="projects"></section>
+      <section id="skills">
+        <div class="skills-content">
+          <div class="skills-info">
+            <p class="page-index">03 / SKILLS</p>
+            <h2 class="page-title">SKILLS & TECHNOLOGIES_</h2>
+            <p class="page-text">
+              A comprehensive skill set for building full-stack, data-driven
+              applications from the user interface to the database.
+            </p>
+          </div>
+
+          <div class="image-frame">
+            <img
+              class="skills-image"
+              src="./assets/images/skills_image.webp"
+              width="1920"
+              height="1425"
+              loading="lazy"
+              decoding="async"
+              alt="A dark developer workspace with computer monitors"
+            />
+          </div>
+
+          <div class="skills-container">
+            <div class="skills-group">
+              <img
+                class="skill-icon"
+                src="./assets/icons/front-end-development_icon.svg"
+                alt=""
+              />
+              <div class="skill-intro">
+                <h3 class="skill-title">FRONT END</h3>
+                <p class="skill-text">
+                  Building responsive, accessible user interfaces.
+                </p>
+              </div>
+              <div class="skill-node-grp">
+                <p class="skill-node">HTML</p>
+                <p class="skill-node">CSS</p>
+                <p class="skill-node">JAVASCRIPT</p>
+                <p class="skill-node">REACT</p>
+              </div>
+            </div>
+
+            <div class="skills-group">
+              <img
+                class="skill-icon"
+                src="./assets/icons/back-end-development_icon.svg"
+                alt=""
+              />
+              <div class="skill-intro">
+                <h3 class="skill-title">BACK END</h3>
+                <p class="skill-text">
+                  Developing server-side logic, APIs and full-stack features.
+                </p>
+              </div>
+              <div class="skill-node-grp">
+                <p class="skill-node">PYTHON</p>
+                <p class="skill-node">PHP</p>
+                <p class="skill-node">C#</p>
+                <p class="skill-node">NODE.JS</p>
+                <p class="skill-node">EXPRESS</p>
+              </div>
+            </div>
+
+            <div class="skills-group">
+              <img
+                class="skill-icon"
+                src="./assets/icons/databases_icon.svg"
+                alt=""
+              />
+              <div class="skill-intro">
+                <h3 class="skill-title">DATABASES</h3>
+                <p class="skill-text">
+                  Designing and working with relational databases.
+                </p>
+              </div>
+              <div class="skill-node-grp">
+                <p class="skill-node">SQL</p>
+                <p class="skill-node">MYSQL</p>
+                <p class="skill-node">POSTGRESQL</p>
+              </div>
+            </div>
+
+            <div class="skills-group">
+              <img
+                class="skill-icon"
+                src="./assets/icons/developer-tools_icon.svg"
+                alt=""
+              />
+              <div class="skill-intro">
+                <h3 class="skill-title">TOOLS & PRACTICES</h3>
+                <p class="skill-text">
+                  Version control, testing and real-world development workflows.
+                </p>
+              </div>
+              <div class="skill-node-grp">
+                <p class="skill-node">GIT</p>
+                <p class="skill-node">GITHUB</p>
+                <p class="skill-node">REST APIs</p>
+                <p class="skill-node">TESTING</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <span class="scroll-indicator" aria-hidden="true"></span>
+      </section>
+
+      <section id="projects">
+        <div class="projects-content">
+          <div class="projects-info">
+            <p class="page-index">04 / PROJECTS</p>
+            <h2 class="page-title">PROJECTS_</h2>
+            <p class="page-text">
+              A collection of projects that demonstrate my skills,
+              problem-solving and practical application of core technologies.
+            </p>
+          </div>
+          <div class="projects-container">
+            <div class="project-box">
+              <div class="left-col">
+                <img
+                  class="project-icon"
+                  src="./assets/icons/e-mail_icon.svg"
+                  alt=""
+                />
+              </div>
+
+              <div class="project-details">
+                <h3 class="project-title">ATM Simulator</h3>
+                <p class="project-description">
+                  A Python console application with deposit, withdrawal, balance
+                  and multi-language support (EN / HU).
+                </p>
+                <div class="bottom-section">
+                  <div class="project-stack">
+                    <p class="project-node">Python</p>
+                    <p class="project-node">OOP</p>
+                  </div>
+                  <div class="links">
+                    <span
+                      class="link-placeholder"
+                      title="Project link coming soon"
+                      aria-hidden="true"
+                    >
+                      <img src="./assets/icons/external-link_icon.svg" alt="" />
+                    </span>
+                    <span
+                      class="link-placeholder"
+                      title="Project link coming soon"
+                      aria-hidden="true"
+                    >
+                      <img src="./assets/icons/github.svg" alt="" />
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-box">
+              <div class="left-col">
+                <img
+                  class="project-icon"
+                  src="./assets/icons/e-mail_icon.svg"
+                  alt=""
+                />
+              </div>
+
+              <div class="project-details">
+                <h3 class="project-title">ATM Simulator</h3>
+                <p class="project-description">
+                  A Python console application with deposit, withdrawal, balance
+                  and multi-language support (EN / HU).
+                </p>
+                <div class="bottom-section">
+                  <div class="project-stack">
+                    <p class="project-node">Python</p>
+                    <p class="project-node">OOP</p>
+                  </div>
+                  <div class="links">
+                    <span
+                      class="link-placeholder"
+                      title="Project link coming soon"
+                      aria-hidden="true"
+                    >
+                      <img src="./assets/icons/external-link_icon.svg" alt="" />
+                    </span>
+                    <span
+                      class="link-placeholder"
+                      title="Project link coming soon"
+                      aria-hidden="true"
+                    >
+                      <img src="./assets/icons/github.svg" alt="" />
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <span class="scroll-indicator" aria-hidden="true"></span>
+      </section>
+
       <section id="contact">
-        <footer></footer>
+        <div class="contact-content">
+          <div class="contact-details">
+            <div class="contact-info">
+              <p class="page-index">05 / CONTACT</p>
+              <h2 class="page-title">GET IN TOUCH_</h2>
+              <p class="page-text">
+                Have a question, a project idea or just want to connect? I'd be
+                happy to hear from you.
+              </p>
+            </div>
+
+            <div class="contact-links">
+              <div class="contact-link">
+                <div class="link-img-container">
+                  <img
+                    class="link-icon"
+                    src="./assets/icons/e-mail_icon.svg"
+                    alt=""
+                  />
+                </div>
+
+                <div class="link-details">
+                  <h3 class="link-name">EMAIL</h3>
+                  <p class="link-address">your.email@example.com</p>
+                </div>
+
+                <span
+                  class="contact-link-placeholder"
+                  title="Contact link not configured"
+                  aria-hidden="true"
+                >
+                  <img
+                    class="link"
+                    src="./assets/icons/external-link_icon.svg"
+                    alt=""
+                  />
+                </span>
+              </div>
+
+              <div class="contact-link">
+                <div class="link-img-container">
+                  <img
+                    class="link-icon"
+                    src="./assets/icons/github.svg"
+                    alt=""
+                  />
+                </div>
+
+                <div class="link-details">
+                  <h3 class="link-name">GITHUB</h3>
+                  <p class="link-address">github.com/your-username</p>
+                </div>
+
+                <span
+                  class="contact-link-placeholder"
+                  title="Contact link not configured"
+                  aria-hidden="true"
+                >
+                  <img
+                    class="link"
+                    src="./assets/icons/external-link_icon.svg"
+                    alt=""
+                  />
+                </span>
+              </div>
+
+              <div class="contact-link">
+                <div class="link-img-container">
+                  <img
+                    class="link-icon"
+                    src="./assets/icons/linkedin.png"
+                    alt=""
+                  />
+                </div>
+
+                <div class="link-details">
+                  <h3 class="link-name">LINKEDIN</h3>
+                  <p class="link-address">linkedin.com/in/your-username</p>
+                </div>
+
+                <span
+                  class="contact-link-placeholder"
+                  title="Contact link not configured"
+                  aria-hidden="true"
+                >
+                  <img
+                    class="link"
+                    src="./assets/icons/external-link_icon.svg"
+                    alt=""
+                  />
+                </span>
+              </div>
+            </div>
+
+            <div class="contact-photo">
+              <img
+                src="./assets/images/contact_image.webp"
+                width="1920"
+                height="1280"
+                loading="lazy"
+                decoding="async"
+                alt="Developer workspace with a laptop, coffee mug and plants"
+              />
+            </div>
+          </div>
+
+          <div class="contact-form">
+            <form
+              id="contact-message-form"
+              method="post"
+              aria-labelledby="contact-form-title"
+            >
+              <div class="form-title">
+                <div class="icon-container">
+                  <img
+                    class="form-icon"
+                    src="./assets/icons/send-message_icon.svg"
+                    alt=""
+                  />
+                </div>
+                <h3 id="contact-form-title">SEND A MESSAGE</h3>
+              </div>
+
+              <div class="form-details">
+                <div class="input-container">
+                  <label class="visually-hidden" for="name"> Your Name </label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="YOUR NAME *"
+                    autocomplete="name"
+                    required
+                  />
+                </div>
+
+                <div class="input-container">
+                  <label class="visually-hidden" for="email">
+                    Your Email
+                  </label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="YOUR EMAIL *"
+                    autocomplete="email"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="input-container">
+                <label class="visually-hidden" for="subject"> Subject </label>
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  placeholder="SUBJECT"
+                />
+              </div>
+
+              <div class="input-container">
+                <label class="visually-hidden" for="message">
+                  Your Message
+                </label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="6"
+                  placeholder="YOUR MESSAGE *"
+                  required
+                ></textarea>
+              </div>
+
+              <button class="input-submit" type="submit">
+                SEND MESSAGE
+                <span aria-hidden="true">&rarr;</span>
+              </button>
+              <p class="form-status" id="contact-form-status" role="status"></p>
+            </form>
+          </div>
+
+          <footer class="contact-footer">
+            <div class="footer-info">
+              <p class="footer-name">&copy; 2026 Mate Moho</p>
+              <p class="footer-tech">BUILT WITH HTML / CSS / JAVASCRIPT</p>
+            </div>
+
+            <a class="back-to-top" href="#home">
+              BACK TO TOP
+              <span aria-hidden="true">&uarr;</span>
+            </a>
+          </footer>
+        </div>
       </section>
     </main>
   </body>

@@ -1,1 +1,168 @@
+/* =========================
+   SHARED SECTION STYLES
+   ========================= */
 
+.page-index {
+  font-family: var(--font-technical);
+  font-size: 0.875rem;
+  margin-bottom: 1.5rem;
+}
+
+.page-index::before {
+  content: "//";
+  margin-right: 10px;
+}
+
+.page-title {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  overflow-wrap: anywhere;
+  margin-bottom: 2rem;
+}
+
+.page-text {
+  max-width: 550px;
+  color: var(--color-accent);
+  font-family: var(--font-code);
+  font-size: 0.825rem;
+}
+
+/* SHARED IMAGE FRAME */
+
+.image-frame {
+  display: none;
+  position: relative;
+  width: 100%;
+  max-width: 480px;
+  padding: 10px;
+  color: var(--color-text-primary);
+}
+
+.image-frame::before,
+.image-frame::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 24px;
+  z-index: 1;
+  pointer-events: none;
+
+  background:
+    linear-gradient(currentColor, currentColor) top left / 24px 2px no-repeat,
+    linear-gradient(currentColor, currentColor) bottom left / 24px 2px no-repeat,
+    linear-gradient(currentColor, currentColor) top left / 2px 24px no-repeat,
+    linear-gradient(currentColor, currentColor) bottom left / 2px 24px no-repeat;
+}
+
+.image-frame::before {
+  left: 0;
+}
+
+.image-frame::after {
+  right: 0;
+  transform: scaleX(-1);
+}
+
+.about-image,
+.skills-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.1) brightness(0.8);
+}
+
+/* SHARED SCROLL INDICATOR */
+
+.scroll-indicator {
+  display: block;
+  position: relative;
+  align-self: center;
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  background: url("../assets/icons/scroll-indicator_icon.svg") center / contain
+    no-repeat;
+  transition: opacity 0.3s ease;
+}
+
+.scroll-indicator::after {
+  content: "";
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 50%;
+  width: 10px;
+  height: 10px;
+  border-right: 2px solid var(--color-text-primary);
+  border-bottom: 2px solid var(--color-text-primary);
+  animation: point-down 1.5s ease-in-out infinite;
+}
+
+.scroll-indicator.is-hidden {
+  opacity: 0;
+}
+
+@keyframes point-down {
+  0%,
+  100% {
+    transform: translate(-50%, 0) rotate(45deg);
+  }
+
+  50% {
+    transform: translate(-50%, 6px) rotate(45deg);
+  }
+}
+
+/* =========================
+   RESPONSIVE - DESKTOP
+   ========================= */
+
+@media (min-width: 1024px) {
+  .page-index {
+    font-size: 1.125rem;
+  }
+
+  .page-title {
+    font-size: 3.5rem;
+    margin-bottom: 3rem;
+  }
+
+  .page-text {
+    font-size: 1.125rem;
+  }
+
+  .image-frame {
+    display: block;
+  }
+
+  .scroll-indicator {
+    width: 48px;
+    height: 48px;
+  }
+}
+
+/* Hide decorative indicators where vertical space is limited. */
+
+@media (max-width: 1023px) and (orientation: landscape) and (max-height: 550px) {
+  #about .scroll-indicator,
+  #skills .scroll-indicator {
+    display: none;
+  }
+}
+
+@media (min-width: 1024px) and (max-height: 850px) {
+  #about .scroll-indicator,
+  #skills .scroll-indicator {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-indicator,
+  .scroll-indicator::after {
+    animation: none;
+    transition: none;
+  }
+}

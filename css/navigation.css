@@ -38,6 +38,10 @@ nav {
 }
 
 .mobile-nav a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--mobile-nav-height);
   color: var(--color-text-muted);
 }
 
