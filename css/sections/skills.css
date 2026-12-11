@@ -1,0 +1,144 @@
+/* =========================
+   SKILLS SECTION
+   ========================= */
+
+#skills {
+  display: flex;
+  flex-direction: column;
+  padding: 4rem 1.5rem;
+}
+
+.skills-content {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 1440px;
+  margin-inline: auto;
+}
+
+.skills-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-top: 3rem;
+}
+
+/* SKILL GROUPS */
+
+.skills-group {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr);
+  align-items: center;
+  gap: 0.75rem 1rem;
+}
+
+.skill-icon {
+  width: 64px;
+  height: 64px;
+  border: 2px solid var(--color-border);
+  border-radius: 8px;
+  padding: 0.625rem;
+  object-fit: contain;
+}
+
+.skill-intro {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.5rem;
+  min-width: 0;
+}
+
+.skill-title {
+  font-family: var(--font-technical);
+}
+
+.skill-text {
+  font-family: var(--font-technical);
+  font-size: 0.825rem;
+}
+
+/* TECHNOLOGY TAGS */
+
+.skill-node-grp {
+  grid-column: 2;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 0;
+}
+
+.skill-node {
+  border: 2px solid var(--color-border);
+  border-radius: 999px;
+  padding: 0.4rem 0.8rem;
+  font-family: var(--font-technical);
+  font-size: 0.825rem;
+  white-space: nowrap;
+}
+
+/* SCROLL INDICATOR */
+
+#skills .scroll-indicator {
+  margin: 2rem auto;
+}
+
+/* =========================
+   RESPONSIVE - DESKTOP
+   ========================= */
+
+@media (min-width: 1024px) {
+  .skills-content {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 3rem;
+  }
+
+  .skills-info {
+    flex: 1;
+    min-width: 0;
+  }
+
+  #skills .image-frame {
+    flex: 0 0 38%;
+    max-width: 480px;
+  }
+
+  /* Place skill rows below the introduction and image. */
+  .skills-container {
+    flex: 0 0 100%;
+    width: 100%;
+    margin-top: 0;
+  }
+
+  .skills-group {
+    grid-template-columns: 75px minmax(240px, 390px) minmax(0, 1fr);
+    gap: 2rem;
+  }
+
+  .skill-icon {
+    width: 75px;
+    height: 75px;
+  }
+
+  .skill-intro {
+    min-height: 75px;
+    padding-left: 1.5rem;
+    border-left: 2px solid var(--color-border);
+  }
+
+  .skill-node-grp {
+    grid-column: auto;
+    min-height: 75px;
+    gap: 0.75rem;
+    padding-left: 2rem;
+    border-left: 2px solid var(--color-border);
+  }
+
+  .skill-node {
+    padding: 0.5rem 1.25rem;
+    font-size: 1rem;
+  }
+}

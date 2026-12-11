@@ -25,7 +25,6 @@
   margin-bottom: 0.5rem;
   text-align: center;
   overflow-wrap: anywhere;
-  position: relative;
 }
 
 .role-text {
@@ -105,45 +104,10 @@
   }
 }
 
-.scroll-indicator {
-  position: relative;
-  width: 36px;
-  height: 36px;
+/* HOME SCROLL INDICATOR */
+
+#home .scroll-indicator {
   margin-top: 5rem;
-  transition: opacity 0.3s ease;
-  display: block;
-  background: url("../../assets/icons/scroll-indicator_icon.svg") center /
-    contain no-repeat;
-}
-
-.scroll-indicator::after {
-  content: "";
-  position: absolute;
-  top: calc(100% + 6px);
-  left: 50%;
-
-  width: 10px;
-  height: 10px;
-
-  border-right: 2px solid var(--color-text-primary);
-  border-bottom: 2px solid var(--color-text-primary);
-
-  animation: point-down 1.5s ease-in-out infinite;
-}
-
-@keyframes point-down {
-  0%,
-  100% {
-    transform: translate(-50%, 0) rotate(45deg);
-  }
-
-  50% {
-    transform: translate(-50%, 6px) rotate(45deg);
-  }
-}
-
-.scroll-indicator.is-hidden {
-  opacity: 0;
 }
 
 /* =========================
@@ -173,9 +137,10 @@
   .typewriter-text {
     font-size: 1.25rem;
   }
+}
 
-  .scroll-indicator {
-    width: 48px;
-    height: 48px;
+@media (prefers-reduced-motion: reduce) {
+  .typewriter-text::after {
+    animation: none;
   }
 }

@@ -27,72 +27,6 @@
   min-width: 0;
 }
 
-.page-index {
-  font-size: 0.875rem;
-  margin-bottom: 1.5rem;
-  font-family: var(--font-technical);
-}
-
-.page-index::before {
-  content: "//";
-  margin-right: 10px;
-}
-
-.page-title {
-  font-size: 2.5rem;
-  margin-bottom: 2rem;
-  font-family: var(--font-display);
-}
-
-.page-text {
-  font-family: var(--font-code);
-  color: var(--color-accent);
-  font-size: 0.825rem;
-  max-width: 550px;
-}
-
-.about-image {
-  display: block;
-  width: 100%;
-  max-width: 480px;
-  aspect-ratio: 3 / 2;
-  object-fit: cover;
-  filter: grayscale(100%) contrast(1.1) brightness(0.8);
-}
-
-.about-image-frame {
-  position: relative;
-  width: 100%;
-  max-width: 480px;
-  padding: 10px;
-  color: var(--color-text-primary);
-  display: none;
-}
-
-.about-image-frame::before,
-.about-image-frame::after {
-  content: "";
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  width: 24px;
-
-  background:
-    linear-gradient(currentColor, currentColor) top left / 24px 2px no-repeat,
-    linear-gradient(currentColor, currentColor) bottom left / 24px 2px no-repeat,
-    linear-gradient(currentColor, currentColor) top left / 2px 24px no-repeat,
-    linear-gradient(currentColor, currentColor) bottom left / 2px 24px no-repeat;
-}
-
-.about-image-frame::before {
-  left: 0;
-}
-
-.about-image-frame::after {
-  right: 0;
-  transform: scaleX(-1);
-}
-
 /* ABOUT CARDS */
 
 .about-card-container {
@@ -140,38 +74,7 @@
 /* SCROLL INDICATOR */
 
 #about .scroll-indicator {
-  position: relative;
-  transform: none;
-  margin: auto;
-  display: block;
-  background: url("../../assets/icons/scroll-indicator_icon.svg") center /
-    contain no-repeat;
-}
-
-#about .scroll-indicator::after {
-  content: "";
-  position: absolute;
-  top: calc(100% + 6px);
-  left: 50%;
-
-  width: 10px;
-  height: 10px;
-
-  border-right: 2px solid var(--color-text-primary);
-  border-bottom: 2px solid var(--color-text-primary);
-
-  animation: point-down 1.5s ease-in-out infinite;
-}
-
-@keyframes point-down {
-  0%,
-  100% {
-    transform: translate(-50%, 0) rotate(45deg);
-  }
-
-  50% {
-    transform: translate(-50%, 6px) rotate(45deg);
-  }
+  margin: 2rem auto;
 }
 
 /* =========================
@@ -183,25 +86,15 @@
     padding: 6rem 2.5rem;
   }
 
-  .about-image-frame {
-    display: block;
+  .about-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(240px, 38%);
+    align-items: start;
+    gap: 3rem;
   }
 
-  .page-index {
-    font-size: 1.125rem;
-  }
-
-  .page-title {
-    font-size: 3.5rem;
-    margin-bottom: 3rem;
-  }
-
-  .page-text {
-    font-size: 1.125rem;
-  }
-
-  #about .scroll-indicator {
-    margin: 8rem auto 0 auto;
+  #about .image-frame {
+    justify-self: end;
   }
 }
 
@@ -211,26 +104,18 @@
 
 @media (min-width: 1200px) {
   .about-intro {
-    display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(360px, 480px);
-    gap: 3rem;
-    align-items: start;
-  }
-
-  .about-image {
-    justify-self: end;
   }
 
   .about-card-container {
-    grid-template-columns: repeat(2, minmax(380px, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 3rem 2rem;
   }
-
-  .sub-title,
-  .sub-text {
-    white-space: nowrap;
-  }
 }
+
+/* =========================
+   SHORT DESKTOP
+   ========================= */
 
 @media (min-width: 1024px) and (max-height: 850px) {
   #about {
@@ -244,13 +129,17 @@
 
   .about-image {
     height: 220px;
-    object-fit: cover;
+    aspect-ratio: auto;
   }
 
   .about-card-container {
     row-gap: 1.5rem;
   }
 }
+
+/* =========================
+   MOBILE LANDSCAPE
+   ========================= */
 
 @media (max-width: 1023px) and (orientation: landscape) and (max-height: 550px) {
   #about {
@@ -259,9 +148,5 @@
 
   .about-intro {
     margin-bottom: 2rem;
-  }
-
-  #about .scroll-indicator {
-    display: none;
   }
 }
